@@ -1,51 +1,30 @@
 # Almazoon Dentistry Clinic — unofficial website preview
 
-A bilingual preview site (English at `/`, Arabic at `/ar`) for Almazoon Dentistry Clinic, Muwaileh, Sharjah. Made for the clinic's review. Not the clinic's official site, not indexed.
+A bilingual preview site (English at `/`, Arabic at `/ar/`) made for Almazoon Dentistry Clinic so the clinic can look at a website before deciding whether it wants one. It is not the clinic's official site, it is not indexed, and every fact on it comes from the clinic's own public Google listing, checked 17 December 2026.
 
-## Facts and sources (all checked 13 December 2026)
+Live at https://flyboiilii.github.io/almazoon-dentistry-demo-instinct/
 
-| Fact on the site | Value used | Source |
-| --- | --- | --- |
-| Trading name | Almazoon Dentistry Clinic | Building signage; Google; WhatsApp Business profile name |
-| Arabic name | عيادة المزون للأسنان | Building signage and Instagram profile name |
-| Tagline | "Smile for Ever" | The clinic's own signage and Instagram, spelled exactly as they write it |
-| Address | Office 301, Alras 1 building, beside the ADNOC station, University City Road, Muwaileh, Sharjah | The clinic's own Instagram post |
-| Coordinates | 25.31095, 55.45925 | Google Business listing |
-| Phone and WhatsApp | +971 52 499 8877 | Google listing and the sign; the clinic's Instagram tells patients to book on WhatsApp at 0524998877; `wa.me/971524998877` resolves to "Almazoon Dental Clinic" |
-| Hours | Sun and Fri 11:00 AM–7:00 PM, Mon–Thu and Sat 10:00 AM–10:00 PM | Google listing hours panel |
-| Google rating | 4.8 from 201 reviews | Google listing |
-| Treatments | laser whitening, cleaning, fillings, crowns, extractions, cosmetic dentistry | The clinic's own Instagram service highlights and captions |
-| Instagram | instagram.com/almazoon.dentistry | The handle on the clinic's sign |
+## Facts on the page, and where they came from
 
-Google Maps place: https://www.google.com/maps/search/?api=1&query=Almazoon+Dentistry+Clinic&query_place_id=ChIJ-5vj3DxfXz4RUQJ89-1Szx4
+| Fact | Value | Source |
+|---|---|---|
+| Trading name (English) | Almazoon Dentistry Clinic | Google listing |
+| Trading name (Arabic) | عيادة المزون للأسنان | Google listing / the clinic's own signage |
+| Address | University City Road, Muwaileh Commercial, Industrial Area, Sharjah, United Arab Emirates. | Google listing |
+| Phone | +971 52 499 8877 | Google listing |
+| WhatsApp | +971524998877 | wa.me business profile checked 17 Dec 2026 |
+| Rating / reviews | 4.8 from 201 | Google listing, 17 Dec 2026 |
+| Hours | Saturday 10:00 AM – 10:00 PM; Sunday 11:00 AM – 7:00 PM; Monday 10:00 AM – 10:00 PM; Tuesday 10:00 AM – 10:00 PM; Wednesday 10:00 AM – 10:00 PM; Thursday 10:00 AM – 10:00 PM; Friday 11:00 AM – 7:00 PM | Google listing |
+| Photos | 5 photos | The clinic's own Google listing photos |
 
-### Hours: one version only
+Review quoted: Dalal Ali, 4 months ago. Arabic original, English rendering is ours.
 
-The clinic's Instagram bio says daily 12–8 with Sunday closed; Google says Sunday 11–7, Mon–Thu and Sat 10–10, Friday 11–7. The two cannot both be right. The page shows Google's, because that is what patients searching see, and keeps the line telling people to message before a late visit. The Instagram version is not printed.
+## What is deliberately not on the page
 
-### Treatments: the clinic's own list, nothing more
-
-The six treatments come from the clinic's own Instagram service highlights and captions. Implants, orthodontics, root canals and veneers are deliberately absent: they appear only in Google's AI summary, not in anything the clinic published.
-
-### Deliberately left out
-
-- **Doctors.** The clinic publishes no names or bios. Reviews name doctors; reviews are not a roster.
-- **Prices, warranties, before-and-after cases, founding date.** None published.
-- **Email.** Exists on a government listing, not on anything the clinic controls, so not printed.
-
-## Illustrations and photography
-
-Hero photograph is licensed stock (CC BY 2.0, Wikimedia Commons), captioned as a stock photo and not this clinic. Before/after pairs are generated illustrations, captioned as illustrations. 3D explainers use the template's models.
+- No treatment list, prices, doctors' names or credentials beyond what the listing itself publishes.
+- No stock photography and no generated imagery: every photo is one the clinic published on its own listing.
+- No before/after cases.
 
 ## Build
 
-```bash
-npm install
-npm run build   # static export to out/
-```
-
-`basePath: /almazoon-dentistry-demo-instinct`, every asset path prefixed, every route `noindex, nofollow`.
-
-## Credit
-
-Site by Hady Ashraf — https://flyboiilii-ai.github.io/
+Static HTML, one stylesheet, no JavaScript. Design system from Hady Ashraf's dental template; the CSS bundle is the same one the other previews use, with this clinic's palette.
